@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffe9ef" />
+    <title>나의 다이어리</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="diary">
+      <header>
+        <p class="eyebrow">MY DAILY RECORD</p>
+        <h1>나의 다이어리</h1>
+        <p class="subtitle">오늘의 마음과 기억을 남겨 보세요.</p>
+        <p id="pwa-status" class="pwa-status" aria-live="polite">오프라인 사용을 준비 중이에요.</p>
+      </header>
+
+      <section class="entry-card" aria-labelledby="entry-title">
+        <h2 id="entry-title">오늘의 기록</h2>
+        <label for="entry-date">날짜</label>
+        <input id="entry-date" type="date" />
+
+        <label for="entry-content">무슨 일이 있었나요?</label>
+        <textarea id="entry-content" rows="9" placeholder="오늘 있었던 일을 자유롭게 적어 보세요."></textarea>
+
+        <div class="actions">
+          <button id="save-button" type="button">기록 저장하기</button>
+          <button id="delete-button" class="delete-button" type="button">이 날짜의 기록 삭제</button>
+        </div>
+        <p id="message" class="message" aria-live="polite"></p>
+      </section>
+
+      <section class="history" aria-labelledby="history-title">
+        <h2 id="history-title">저장한 기록</h2>
+        <p id="empty-history">아직 저장한 기록이 없어요.</p>
+        <ul id="entry-list" class="entry-list"></ul>
+      </section>
+
+      <section class="backup" aria-labelledby="backup-title">
+        <h2 id="backup-title">백업과 복원</h2>
+        <p>일기 전체를 파일로 보관하거나, 이전 백업 파일을 다시 불러올 수 있어요.</p>
+        <div class="backup-actions">
+          <button id="backup-button" class="secondary-button" type="button">백업 파일 내려받기</button>
+          <label class="file-button" for="restore-input">백업 파일 불러오기</label>
+          <input id="restore-input" type="file" accept="application/json" />
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

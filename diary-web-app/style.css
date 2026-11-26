@@ -1,0 +1,122 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #34252a;
+  background: #fff7f9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+.diary {
+  width: min(100% - 32px, 620px);
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+header { margin-bottom: 28px; }
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #b15d76;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1, h2 { margin: 0; }
+h1 { font-size: clamp(2rem, 8vw, 3rem); }
+h2 { font-size: 1.25rem; }
+
+.subtitle { margin: 10px 0 0; color: #725b63; }
+.pwa-status { margin: 10px 0 0; color: #7a4052; font-size: 0.8rem; }
+
+.entry-card {
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+  border: 1px solid #f0d4dc;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgb(111 54 73 / 8%);
+}
+
+label { margin-top: 8px; font-size: 0.9rem; font-weight: 700; }
+
+input, textarea, button {
+  width: 100%;
+  font: inherit;
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #d9bdc6;
+  border-radius: 10px;
+  color: inherit;
+  background: #fffafb;
+}
+
+textarea { resize: vertical; }
+input:focus, textarea:focus { outline: 3px solid #ffd7e2; border-color: #b15d76; }
+
+button {
+  margin-top: 8px;
+  padding: 14px;
+  border: 0;
+  border-radius: 10px;
+  color: white;
+  background: #b15d76;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button:hover { background: #93465e; }
+.actions { display: grid; gap: 10px; margin-top: 8px; }
+.actions button { margin-top: 0; }
+.delete-button {
+  color: #9b3546;
+  background: #fff;
+  border: 1px solid #e5aeba;
+}
+.delete-button:hover { color: #fff; background: #9b3546; }
+.message { min-height: 1.5em; margin: 0; color: #7a4052; font-size: 0.9rem; }
+
+.history { margin-top: 32px; }
+.history h2 { margin-bottom: 14px; }
+.history > p { color: #725b63; }
+.entry-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.entry-list button {
+  margin: 0;
+  padding: 14px 16px;
+  color: #4d3039;
+  background: #fff;
+  border: 1px solid #f0d4dc;
+  text-align: left;
+}
+.entry-list button:hover, .entry-list button.active { background: #ffe9ef; }
+
+.backup { margin-top: 32px; padding: 20px; border-radius: 16px; background: #fceff3; }
+.backup h2 { margin-bottom: 8px; }
+.backup p { margin: 0; color: #725b63; font-size: 0.9rem; }
+.backup-actions { display: grid; gap: 10px; margin-top: 16px; }
+.secondary-button, .file-button {
+  display: block;
+  padding: 12px 14px;
+  border: 1px solid #b15d76;
+  border-radius: 10px;
+  color: #8b4058;
+  background: #fff;
+  font-weight: 800;
+  text-align: center;
+  cursor: pointer;
+}
+.secondary-button:hover, .file-button:hover { color: #fff; background: #b15d76; }
+#restore-input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+@media (max-width: 480px) {
+  .diary { width: min(100% - 24px, 620px); padding: 28px 0; }
+  .entry-card { padding: 18px; }
+}

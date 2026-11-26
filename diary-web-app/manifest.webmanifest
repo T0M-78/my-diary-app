@@ -1,0 +1,17 @@
+{
+  "name": "나의 다이어리",
+  "short_name": "다이어리",
+  "description": "나만의 하루 기록 앱",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff7f9",
+  "theme_color": "#ffe9ef",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
